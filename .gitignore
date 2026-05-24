@@ -1,0 +1,4 @@
+.venv/
+similiarity.pkl
+movie_list.pkl
+*.csv
